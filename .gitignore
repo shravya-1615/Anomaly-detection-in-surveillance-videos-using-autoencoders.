@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+outputs/*.mp4
+outputs/*.avi
+outputs/models/
+*.keras
+*.h5
+.vscode/
